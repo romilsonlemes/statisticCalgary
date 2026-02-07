@@ -134,6 +134,12 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
+
+# Environments Personality
+.venv314
+
+
+#
 # Environments
 .env
 .envrc
